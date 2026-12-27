@@ -664,11 +664,14 @@ has to happen at a time you will not be there for.
 #### [think-deeper](skills/T-delegation-and-work-orders/think-deeper/) — get the answer you would reach if you knew what to ask
 
 - **Drafts the plain answer, then questions it.** What is this for, what happens the day after, who
-  has to accept it, is it even required? It answers each one from something it opened, not from memory.
+  has to accept it, is it even required? It answers each one from something it opened, and marks
+  what is only its own judgment.
 - **Others read the draft.** The expert, the person who decides, the other side: each reads it fresh,
   on another vendor's model when you have one installed.
 - **Shows what changed and a better question, then waits.** Strike lines or approve, and you get the
   answer that survived. If nothing changed, it just answers.
+- **Tells you how far the answer gets you.** The final answer is questioned the same way, and says what
+  it won't do for you and what would make it wrong.
 
 *Use it when:* you ask about a field you don't know, or want a more rigorous answer. Name it, or ask
 for a deeper version.

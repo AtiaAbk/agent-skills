@@ -694,13 +694,15 @@ hacerse a una hora en la que no vas a estar.
 
 #### [think-deeper](../../skills/T-delegation-and-work-orders/think-deeper/) — la respuesta a la que llegarías si supieras qué preguntar
 
-- **Escribe la respuesta sencilla y luego la cuestiona.** ¿Para qué sirve? ¿Qué pasa al día siguiente?
-  ¿Quién tiene que aceptarlo? ¿Es siquiera necesario? Responde a cada pregunta con algo que ha abierto,
-  no de memoria.
+- **Escribe la respuesta sencilla y luego la cuestiona.** ¿Para qué sirve? ¿Qué pasa al día
+  siguiente? ¿Quién tiene que aceptarlo? ¿Es siquiera necesario? Responde a cada pregunta con algo
+  que ha abierto y señala lo que es solo su propio criterio.
 - **Otros leen el borrador.** El experto, quien decide y la otra parte lo leen cada uno desde cero, con
   el modelo de otro proveedor si tienes alguno instalado.
 - **Muestra qué ha cambiado y una pregunta mejor, y espera.** Tachas líneas o la apruebas, y recibes la
   respuesta que ha aguantado. Si no ha cambiado nada, responde sin más.
+- **Te dice hasta dónde llega la respuesta.** La respuesta final se cuestiona igual, y dice qué no va a
+  resolverte y qué la haría errónea.
 
 *Úsala cuando:* preguntas por un campo que no conoces o quieres una respuesta más rigurosa. Di su nombre o pide una versión más profunda.
 

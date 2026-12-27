@@ -704,13 +704,15 @@ entre les agents.
 
 #### [think-deeper](../../skills/T-delegation-and-work-orders/think-deeper/) — la réponse que vous auriez obtenue en sachant quoi demander
 
-- **Il rédige la réponse simple, puis la met à l'épreuve.** À quoi ça sert ? Que se passe-t-il le lendemain ?
-  Qui doit l'accepter ? Est-ce même nécessaire ? Il répond à chaque question à partir d'une source
-  qu'il a ouverte, jamais de mémoire.
+- **Il rédige la réponse simple, puis la met à l'épreuve.** À quoi ça sert ? Que se passe-t-il le
+  lendemain ? Qui doit l'accepter ? Est-ce même nécessaire ? Il répond à chaque question à partir
+  d'une source qu'il a ouverte, et signale ce qui n'est que son propre avis.
 - **D'autres relisent le brouillon.** Le spécialiste, la personne qui décide, la partie adverse : chacun le
   lit d'un œil neuf, sur le modèle d'un autre fournisseur si vous en avez un d'installé.
 - **Il montre ce qui a changé et une meilleure question, puis attend.** Vous barrez des lignes ou vous
   approuvez, et vous recevez la réponse qui a tenu. Si rien n'a changé, il répond, tout simplement.
+- **Il vous dit jusqu'où va la réponse.** La réponse finale est mise à l'épreuve de la même façon, et dit
+  ce qu'elle ne règle pas et ce qui la rendrait fausse.
 
 *À utiliser quand :* vous posez une question sur un domaine que vous ne connaissez pas, ou voulez une réponse plus rigoureuse. Donnez son nom, ou demandez une version plus poussée.
 

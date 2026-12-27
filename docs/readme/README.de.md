@@ -705,13 +705,16 @@ Agenten hin- und hertragen willst.
 
 #### [think-deeper](../../skills/T-delegation-and-work-orders/think-deeper/) — die Antwort, auf die du kämst, wenn du wüsstest, was du fragen musst
 
-- **Schreibt erst die einfache Antwort und nimmt sie dann auseinander.** Wozu das Ganze? Was passiert am
-  Tag danach? Wer muss es akzeptieren? Ist es überhaupt nötig? Jede Nachfrage beantwortet er aus
-  einer Quelle, die er geöffnet hat, nicht aus dem Gedächtnis.
+- **Schreibt erst die einfache Antwort und nimmt sie dann auseinander.** Wozu das Ganze? Was
+  passiert am Tag danach? Wer muss es akzeptieren? Ist es überhaupt nötig? Jede Nachfrage
+  beantwortet er aus einer Quelle, die er geöffnet hat; was nur seine eigene Einschätzung ist,
+  kennzeichnet er.
 - **Andere lesen den Entwurf.** Der Profi, die Person, die entscheidet, und die Gegenseite lesen ihn
   jeweils unvoreingenommen, auf dem Modell eines anderen Anbieters, wenn du eins installiert hast.
 - **Zeigt, was sich geändert hat, und eine bessere Frage, und wartet.** Du streichst Zeilen oder gibst
   frei und bekommst die Antwort, die standgehalten hat. Hat sich nichts geändert, antwortet er direkt.
+- **Sagt dir, wie weit die Antwort trägt.** Die endgültige Antwort wird genauso hinterfragt und nennt,
+  was sie nicht leistet und was sie widerlegen würde.
 
 *Nimm es, wenn:* du nach einem Gebiet fragst, das du nicht kennst, oder eine gründlichere Antwort willst. Nenn den Namen oder bitte um eine tiefere Fassung.
 

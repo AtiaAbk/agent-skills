@@ -2,6 +2,31 @@
 
 One section per release, headed by its version. `scripts/release.sh` puts that section at the top of the release page, where every line break shows, so keep each paragraph on one line.
 
+## 1.7.8
+
+### `think-deeper` now questions its final answer too
+
+`think-deeper` pressed its first draft hard, showed you a better question, and waited. Then you approved, and the answer you got had not been pressed at all. "How far does this get me?" and "What do I give up?" were left for you to ask.
+
+- **The answer tells you its limits.** It goes through the same follow-ups first. If it won't get you all the way, the first sentence says so. You also read what you give up, and what would make it wrong.
+- **It stays short.** In one of our tests, the approved answer had grown to 9,000 characters of conditions. The same case now takes about 1,800, with the finished letter in it.
+- **It may say what insiders simply know.** It used to drop a point it had no link for, even when that point decided the matter. Now it says it and marks it as its own judgment.
+- **A question stays a question.** Ask for advice and you get advice. It doesn't start doing things on your accounts or in your files.
+- **What you asked for stays in.** The better question keeps every part of yours. If one part would work against your goal, it comes out, and a line tells you.
+- **Reply however you like.** Approve, strike lines, ask something back, add a fact, or say you want your original question answered. A new fact no longer counts as approval.
+- **Say "deeper" after any answer.** With no question of its own, it now works on the answer you just got.
+
+It helps most in a field you don't know. For something you know well, just ask: a plain answer is quicker. With small free models, a part of your question can still go missing, so read the better question before you approve it.
+
+### Test what happens when the reply gets lost
+
+Your code sends a request, the server does the work, and the answer never arrives. Does your retry do the work twice? `test-writer` now comes with a small lab that plays this out, so your agent can test it. Written by [@tj10987](https://github.com/tj10987).
+
+### Fixed
+
+- `pl`: a card tagged `#08` or `#09` broke the check that stops a third attempt, because Bash read the number as octal. Fixed by [@r1shabhsharma05](https://github.com/r1shabhsharma05).
+- Self Learning's nightly log gives old versions as one total, not one line each. On our machine, those were 13,800 of 14,115 lines.
+
 ## 1.7.7
 
 ### The skills' scripts run on a Mac
