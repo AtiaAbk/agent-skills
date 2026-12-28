@@ -446,7 +446,7 @@ def ledger_ids():
         return set()
     out = set()
     try:
-        with open(LEDGER, encoding="utf-8") as fh:
+        with open(LEDGER, encoding="utf-8", errors="replace") as fh:
             for line in fh:
                 line = line.strip()
                 if not line or '"board_closed"' not in line:
@@ -455,7 +455,7 @@ def ledger_ids():
                     event = json.loads(line)
                 except ValueError:
                     continue
-                if event.get("event") == "board_closed" and isinstance(event.get("id"), str):
+                if isinstance(event, dict) and event.get("event") == "board_closed" and isinstance(event.get("id"), str):
                     out.add(event["id"])
     except OSError as exc:
         # Fail closed: without the ledger a fresh id cannot be proven fresh, and a
