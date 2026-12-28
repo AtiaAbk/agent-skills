@@ -662,6 +662,12 @@ check "invalid TODO_STALE_DAYS exits 64 with a clear error and leaves TODO.md un
     [ "$rc" -eq 64 ] && printf "%s\n" "$out" | grep -q "TODO_STALE_DAYS" &&
         [ "$(cat "$r/TODO.md")" = "$before" ]'
 
+check "out-of-range TODO_STALE_DAYS exits 64 without a traceback" bash -c '
+    r="$(mktemp -d)"; git -C "$r" init -q; printf "# TODO\n\n## OPEN\n" > "$r/TODO.md"
+    out="$(TODO_STALE_DAYS=999999 "'"$TODO"'" check --repo "$r" 2>&1)"; rc=$?
+    [ "$rc" -eq 64 ] && printf "%s\n" "$out" | grep -q "TODO_STALE_DAYS" &&
+        ! printf "%s\n" "$out" | grep -q "Traceback"'
+
 printf '1..%d\n' "$tests"
 if ((failures)); then
     printf '# %d of %d failed\n' "$failures" "$tests"

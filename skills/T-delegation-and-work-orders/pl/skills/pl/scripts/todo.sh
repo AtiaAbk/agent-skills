@@ -738,7 +738,10 @@ def cmd_check():
                             "next todo.sh write adopts and re-stamps it")
 
     closed_already = ledger_ids()
-    limit = datetime.date.fromisoformat(today()) - datetime.timedelta(days=STALE_DAYS)
+    try:
+        limit = datetime.date.fromisoformat(today()) - datetime.timedelta(days=STALE_DAYS)
+    except OverflowError:
+        die(E_USAGE, "TODO_STALE_DAYS is too large for a calendar date, got '%d'" % STALE_DAYS)
     running_high = 0
     for row in rows:
         if row["id"] in closed_already:
